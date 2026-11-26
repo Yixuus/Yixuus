@@ -12,4 +12,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![Party Parrot](https://cultofthepartyparrot.com/parrots/hd/parrot.gif)
+Parrooooooots
+![Party Parrot](https://cultofthepartyparrot.com/parrots/hd/parrot.gif) ![Party Parrot](https://cultofthepartyparrot.com/parrots/hd/gothparrot.gif) 
